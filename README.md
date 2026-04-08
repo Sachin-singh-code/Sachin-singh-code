@@ -57,7 +57,7 @@
 🌐 **Portfolio Website**  
 - Personal portfolio showcasing skills & projects  
 
-🔗 Explore more 👉 https://github.com/Sachin-singh-code
+🔗 Explore more 👉 https://www.linkedin.com/in/sachin-singh-a56254225/
 
 ---
 
